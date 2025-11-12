@@ -1,0 +1,10 @@
+{
+  "/api/user/profile/route": "app/api/user/profile/route.js",
+  "/page": "app/page.js",
+  "/api/user/location-history/route": "app/api/user/location-history/route.js",
+  "/api/user/preferences/route": "app/api/user/preferences/route.js",
+  "/api/user/locations/route": "app/api/user/locations/route.js",
+  "/api/user/stats/route": "app/api/user/stats/route.js",
+  "/api/user/activities/route": "app/api/user/activities/route.js",
+  "/api/weather/route": "app/api/weather/route.js"
+}

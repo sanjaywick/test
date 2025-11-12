@@ -1,0 +1,748 @@
+<testsuites id="" name="" tests="54" failures="8" skipped="0" errors="0" time="92.55675500000001">
+<testsuite name="authentication.spec.ts" timestamp="2025-09-22T06:12:16.999Z" hostname="chromium" tests="3" failures="0" skipped="0" time="27.192" errors="0">
+<testcase name="Authentication Flow › should login with database user credentials" classname="authentication.spec.ts" time="9.752">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\authentication-Authenticat-11c25-h-database-user-credentials-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication Flow › should handle invalid credentials" classname="authentication.spec.ts" time="6.408">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\authentication-Authenticat-52575--handle-invalid-credentials-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication Flow › should allow user to select location after login" classname="authentication.spec.ts" time="11.032">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\authentication-Authenticat-1e69d-select-location-after-login-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="homepage.spec.ts" timestamp="2025-09-22T06:12:16.999Z" hostname="chromium" tests="4" failures="0" skipped="0" time="25.388" errors="0">
+<testcase name="Homepage Navigation › should display login and signup buttons when not authenticated" classname="homepage.spec.ts" time="5.368">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-a8f4b-tons-when-not-authenticated-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation › should navigate to login page when login button is clicked" classname="homepage.spec.ts" time="6.473">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-a4b67-hen-login-button-is-clicked-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation › should navigate to signup page when signup button is clicked" classname="homepage.spec.ts" time="5.809">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-3650c-en-signup-button-is-clicked-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation › should display user menu when authenticated" classname="homepage.spec.ts" time="7.738">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="recipes.spec.ts" timestamp="2025-09-22T06:12:16.999Z" hostname="chromium" tests="6" failures="0" skipped="0" time="71.531" errors="0">
+<testcase name="Recipe Recommendations › should have Dashboard navigation button" classname="recipes.spec.ts" time="14.332">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-acd0f-Dashboard-navigation-button-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should add ingredients and search for recipes" classname="recipes.spec.ts" time="14.585">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should display recipe filters" classname="recipes.spec.ts" time="10.822">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendations-should-display-recipe-filters-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should show ingredient suggestions" classname="recipes.spec.ts" time="10.556">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-678c0-show-ingredient-suggestions-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should handle empty ingredient search" classname="recipes.spec.ts" time="12.016">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-9c232-dle-empty-ingredient-search-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should remove added ingredients" classname="recipes.spec.ts" time="9.22">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-d8139-ld-remove-added-ingredients-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="restaurants.spec.ts" timestamp="2025-09-22T06:12:16.999Z" hostname="chromium" tests="5" failures="2" skipped="0" time="63.257" errors="0">
+<testcase name="Restaurant Search › should have Home navigation button" classname="restaurants.spec.ts" time="14.786">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c081a-have-Home-navigation-button-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restaurant Search › should search restaurants by HSR Layout location" classname="restaurants.spec.ts" time="11.121">
+<failure message="restaurants.spec.ts:23:7 should search restaurants by HSR Layout location" type="FAILURE">
+<![CDATA[  [chromium] › restaurants.spec.ts:23:7 › Restaurant Search › should search restaurants by HSR Layout location 
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]
+    Call log:
+      - waiting for locator('[data-testid="location-selector"]').or(getByPlaceholder(/location/i)).or(locator('input[type="text"]').first())
+        - locator resolved to <button type="button" data-state="open" aria-haspopup="menu" aria-expanded="true" id="radix-:R5d5brpkq:" data-testid="location-selector" aria-controls="radix-:R5d5brpkqH1:" class="inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrin…>…</button>
+        - fill("HSR Layout")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      32 |       await hsrOption.click()
+      33 |     } else {
+    > 34 |       await locationSelector.fill("HSR Layout")
+         |                              ^
+      35 |     }
+      36 |
+      37 |     const searchButton = page
+        at Y:\CIT\A- Sem 9\Minor Project\powerhouselast\tests\restaurants.spec.ts:34:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restaurant Search › should filter restaurants by Indian cuisine" classname="restaurants.spec.ts" time="11.719">
+<failure message="restaurants.spec.ts:56:7 should filter restaurants by Indian cuisine" type="FAILURE">
+<![CDATA[  [chromium] › restaurants.spec.ts:56:7 › Restaurant Search › should filter restaurants by Indian cuisine 
+
+    Error: locator.selectOption: options[0].label: expected string, got object
+
+      60 |       .or(page.locator('[data-testid="cuisine-filter"]'))
+      61 |     if (await cuisineSelect.isVisible()) {
+    > 62 |       await cuisineSelect.selectOption({ label: /indian/i })
+         |                           ^
+      63 |     }
+      64 |
+      65 |     const searchButton = page.getByText("Search Restaurants").or(page.getByRole("button", { name: /search/i }))
+        at Y:\CIT\A- Sem 9\Minor Project\powerhouselast\tests\restaurants.spec.ts:62:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restaurant Search › should show Try Current Location button when no results" classname="restaurants.spec.ts" time="11.691">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-3ad19-tion-button-when-no-results-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restaurant Search › should handle location selector" classname="restaurants.spec.ts" time="13.94">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-42dc5-ld-handle-location-selector-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="authentication.spec.ts" timestamp="2025-09-22T06:12:16.999Z" hostname="edge" tests="3" failures="0" skipped="0" time="25.985" errors="0">
+<testcase name="Authentication Flow › should login with database user credentials" classname="authentication.spec.ts" time="9.463">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\authentication-Authenticat-11c25-h-database-user-credentials-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication Flow › should handle invalid credentials" classname="authentication.spec.ts" time="5.893">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\authentication-Authenticat-52575--handle-invalid-credentials-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication Flow › should allow user to select location after login" classname="authentication.spec.ts" time="10.629">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\authentication-Authenticat-1e69d-select-location-after-login-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="homepage.spec.ts" timestamp="2025-09-22T06:12:16.999Z" hostname="edge" tests="4" failures="0" skipped="0" time="21.477" errors="0">
+<testcase name="Homepage Navigation › should display login and signup buttons when not authenticated" classname="homepage.spec.ts" time="4.444">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-a8f4b-tons-when-not-authenticated-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation › should navigate to login page when login button is clicked" classname="homepage.spec.ts" time="4.714">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-a4b67-hen-login-button-is-clicked-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation › should navigate to signup page when signup button is clicked" classname="homepage.spec.ts" time="5.741">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-3650c-en-signup-button-is-clicked-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation › should display user menu when authenticated" classname="homepage.spec.ts" time="6.578">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="recipes.spec.ts" timestamp="2025-09-22T06:12:16.999Z" hostname="edge" tests="6" failures="1" skipped="0" time="113.271" errors="0">
+<testcase name="Recipe Recommendations › should have Dashboard navigation button" classname="recipes.spec.ts" time="19.865">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-acd0f-Dashboard-navigation-button-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should add ingredients and search for recipes" classname="recipes.spec.ts" time="23.35">
+<failure message="recipes.spec.ts:31:7 should add ingredients and search for recipes" type="FAILURE">
+<![CDATA[  [edge] › recipes.spec.ts:31:7 › Recipe Recommendations › should add ingredients and search for recipes 
+
+    Error: expect(received).toBeTruthy()
+
+    Received: false
+
+      52 |     const hasNoResultsMessage = await noResultsMessage.isVisible()
+      53 |
+    > 54 |     expect(hasResults || hasNoResultsMessage).toBeTruthy()
+         |                                               ^
+      55 |   })
+      56 |
+      57 |   test("should display recipe filters", async ({ page }) => {
+        at Y:\CIT\A- Sem 9\Minor Project\powerhouselast\tests\recipes.spec.ts:54:47
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-edge\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-edge\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-edge\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-edge\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-edge\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-edge\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-edge\video.webm]]
+
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-edge\error-context.md]]
+
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should display recipe filters" classname="recipes.spec.ts" time="17.04">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendations-should-display-recipe-filters-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should show ingredient suggestions" classname="recipes.spec.ts" time="17.054">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-678c0-show-ingredient-suggestions-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should handle empty ingredient search" classname="recipes.spec.ts" time="18.916">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-9c232-dle-empty-ingredient-search-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should remove added ingredients" classname="recipes.spec.ts" time="17.046">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-d8139-ld-remove-added-ingredients-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="restaurants.spec.ts" timestamp="2025-09-22T06:12:16.999Z" hostname="edge" tests="5" failures="2" skipped="0" time="64.619" errors="0">
+<testcase name="Restaurant Search › should have Home navigation button" classname="restaurants.spec.ts" time="20.783">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c081a-have-Home-navigation-button-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restaurant Search › should search restaurants by HSR Layout location" classname="restaurants.spec.ts" time="15.231">
+<failure message="restaurants.spec.ts:23:7 should search restaurants by HSR Layout location" type="FAILURE">
+<![CDATA[  [edge] › restaurants.spec.ts:23:7 › Restaurant Search › should search restaurants by HSR Layout location 
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]
+    Call log:
+      - waiting for locator('[data-testid="location-selector"]').or(getByPlaceholder(/location/i)).or(locator('input[type="text"]').first())
+        - locator resolved to <button type="button" data-state="open" aria-haspopup="menu" aria-expanded="true" id="radix-:R5d5brpkq:" data-testid="location-selector" aria-controls="radix-:R5d5brpkqH1:" class="inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrin…>…</button>
+        - fill("HSR Layout")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      32 |       await hsrOption.click()
+      33 |     } else {
+    > 34 |       await locationSelector.fill("HSR Layout")
+         |                              ^
+      35 |     }
+      36 |
+      37 |     const searchButton = page
+        at Y:\CIT\A- Sem 9\Minor Project\powerhouselast\tests\restaurants.spec.ts:34:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-edge\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-edge\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-edge\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-edge\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-edge\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-edge\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-edge\video.webm]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-edge\error-context.md]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restaurant Search › should filter restaurants by Indian cuisine" classname="restaurants.spec.ts" time="8.474">
+<failure message="restaurants.spec.ts:56:7 should filter restaurants by Indian cuisine" type="FAILURE">
+<![CDATA[  [edge] › restaurants.spec.ts:56:7 › Restaurant Search › should filter restaurants by Indian cuisine 
+
+    Error: locator.selectOption: options[0].label: expected string, got object
+
+      60 |       .or(page.locator('[data-testid="cuisine-filter"]'))
+      61 |     if (await cuisineSelect.isVisible()) {
+    > 62 |       await cuisineSelect.selectOption({ label: /indian/i })
+         |                           ^
+      63 |     }
+      64 |
+      65 |     const searchButton = page.getByText("Search Restaurants").or(page.getByRole("button", { name: /search/i }))
+        at Y:\CIT\A- Sem 9\Minor Project\powerhouselast\tests\restaurants.spec.ts:62:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-edge\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-edge\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-edge\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-edge\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-edge\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-edge\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-edge\video.webm]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-edge\error-context.md]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restaurant Search › should show Try Current Location button when no results" classname="restaurants.spec.ts" time="8.456">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-3ad19-tion-button-when-no-results-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restaurant Search › should handle location selector" classname="restaurants.spec.ts" time="11.675">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-42dc5-ld-handle-location-selector-edge\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="authentication.spec.ts" timestamp="2025-09-22T06:12:16.999Z" hostname="brave" tests="3" failures="0" skipped="0" time="21.652" errors="0">
+<testcase name="Authentication Flow › should login with database user credentials" classname="authentication.spec.ts" time="8.741">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\authentication-Authenticat-11c25-h-database-user-credentials-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication Flow › should handle invalid credentials" classname="authentication.spec.ts" time="5.509">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\authentication-Authenticat-52575--handle-invalid-credentials-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Authentication Flow › should allow user to select location after login" classname="authentication.spec.ts" time="7.402">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\authentication-Authenticat-1e69d-select-location-after-login-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="homepage.spec.ts" timestamp="2025-09-22T06:12:16.999Z" hostname="brave" tests="4" failures="1" skipped="0" time="29.376" errors="0">
+<testcase name="Homepage Navigation › should display login and signup buttons when not authenticated" classname="homepage.spec.ts" time="3.413">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-a8f4b-tons-when-not-authenticated-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation › should navigate to login page when login button is clicked" classname="homepage.spec.ts" time="4.466">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-a4b67-hen-login-button-is-clicked-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation › should navigate to signup page when signup button is clicked" classname="homepage.spec.ts" time="5.539">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-3650c-en-signup-button-is-clicked-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Homepage Navigation › should display user menu when authenticated" classname="homepage.spec.ts" time="15.958">
+<failure message="homepage.spec.ts:25:7 should display user menu when authenticated" type="FAILURE">
+<![CDATA[  [brave] › homepage.spec.ts:25:7 › Homepage Navigation › should display user menu when authenticated 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByText('Welcome, Test User')
+    Expected: visible
+    Received: <element(s) not found>
+    Timeout:  10000ms
+
+    Call log:
+      - Expect "toBeVisible" with timeout 10000ms
+      - waiting for getByText('Welcome, Test User')
+
+
+      41 |
+      42 |     await expect(page.getByTestId("user-menu")).toBeVisible()
+    > 43 |     await expect(page.getByText("Welcome, Test User")).toBeVisible()
+         |                                                        ^
+      44 |   })
+      45 | })
+      46 |
+        at Y:\CIT\A- Sem 9\Minor Project\powerhouselast\tests\homepage.spec.ts:43:56
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-brave\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-brave\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-brave\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-brave\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-brave\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-brave\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-brave\video.webm]]
+
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-brave\error-context.md]]
+
+[[ATTACHMENT|test-results\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="recipes.spec.ts" timestamp="2025-09-22T06:12:16.999Z" hostname="brave" tests="6" failures="0" skipped="0" time="67.622" errors="0">
+<testcase name="Recipe Recommendations › should have Dashboard navigation button" classname="recipes.spec.ts" time="10.457">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-acd0f-Dashboard-navigation-button-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should add ingredients and search for recipes" classname="recipes.spec.ts" time="12.6">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should display recipe filters" classname="recipes.spec.ts" time="8.821">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendations-should-display-recipe-filters-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should show ingredient suggestions" classname="recipes.spec.ts" time="11.833">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-678c0-show-ingredient-suggestions-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should handle empty ingredient search" classname="recipes.spec.ts" time="12.807">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-9c232-dle-empty-ingredient-search-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Recipe Recommendations › should remove added ingredients" classname="recipes.spec.ts" time="11.104">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\recipes-Recipe-Recommendat-d8139-ld-remove-added-ingredients-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="restaurants.spec.ts" timestamp="2025-09-22T06:12:16.999Z" hostname="brave" tests="5" failures="2" skipped="0" time="41.275" errors="0">
+<testcase name="Restaurant Search › should have Home navigation button" classname="restaurants.spec.ts" time="11.647">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c081a-have-Home-navigation-button-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restaurant Search › should search restaurants by HSR Layout location" classname="restaurants.spec.ts" time="9.995">
+<failure message="restaurants.spec.ts:23:7 should search restaurants by HSR Layout location" type="FAILURE">
+<![CDATA[  [brave] › restaurants.spec.ts:23:7 › Restaurant Search › should search restaurants by HSR Layout location 
+
+    Error: locator.isVisible: Error: strict mode violation: getByText('HSR Layout').or(locator('[data-testid="location-option-HSR Layout"]')) resolved to 2 elements:
+        1) <button data-testid="location-option-HSR Layout" class="inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-gray-900 flex-1 justify-start text-left h-auto p-0">…</button> aka getByTestId('location-option-HSR Layout')
+        2) <div class="font-medium">HSR Layout</div> aka getByTestId('location-option-HSR Layout')
+
+    Call log:
+        - checking visibility of getByText('HSR Layout').or(locator('[data-testid="location-option-HSR Layout"]'))
+
+
+      29 |
+      30 |     const hsrOption = page.getByText("HSR Layout").or(page.locator('[data-testid="location-option-HSR Layout"]'))
+    > 31 |     if (await hsrOption.isVisible()) {
+         |                         ^
+      32 |       await hsrOption.click()
+      33 |     } else {
+      34 |       await locationSelector.fill("HSR Layout")
+        at Y:\CIT\A- Sem 9\Minor Project\powerhouselast\tests\restaurants.spec.ts:31:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-brave\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-brave\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-brave\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-brave\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-brave\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-brave\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-brave\video.webm]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-brave\error-context.md]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restaurant Search › should filter restaurants by Indian cuisine" classname="restaurants.spec.ts" time="8.485">
+<failure message="restaurants.spec.ts:56:7 should filter restaurants by Indian cuisine" type="FAILURE">
+<![CDATA[  [brave] › restaurants.spec.ts:56:7 › Restaurant Search › should filter restaurants by Indian cuisine 
+
+    Error: locator.selectOption: options[0].label: expected string, got object
+
+      60 |       .or(page.locator('[data-testid="cuisine-filter"]'))
+      61 |     if (await cuisineSelect.isVisible()) {
+    > 62 |       await cuisineSelect.selectOption({ label: /indian/i })
+         |                           ^
+      63 |     }
+      64 |
+      65 |     const searchButton = page.getByText("Search Restaurants").or(page.getByRole("button", { name: /search/i }))
+        at Y:\CIT\A- Sem 9\Minor Project\powerhouselast\tests\restaurants.spec.ts:62:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-brave\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-brave\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-brave\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-brave\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-brave\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-brave\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-brave\video.webm]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-brave\error-context.md]]
+
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restaurant Search › should show Try Current Location button when no results" classname="restaurants.spec.ts" time="4.532">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-3ad19-tion-button-when-no-results-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Restaurant Search › should handle location selector" classname="restaurants.spec.ts" time="6.616">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\restaurants-Restaurant-Sea-42dc5-ld-handle-location-selector-brave\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

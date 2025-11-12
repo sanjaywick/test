@@ -1,0 +1,104 @@
+# Page snapshot
+
+```yaml
+- generic:
+  - generic:
+    - navigation:
+      - generic:
+        - link:
+          - /url: /
+          - text: LatePlate Finder
+        - generic:
+          - link:
+            - /url: /
+            - button [ref=e1] [cursor=pointer]: Home
+    - generic:
+      - generic:
+        - heading [level=1]: Find Your Favorite Restaurants
+        - paragraph: Discover amazing restaurants open anytime with intelligent analytics-driven recommendations
+        - generic:
+          - img
+          - generic: Powered by location analysis, preference matching, and real-time availability
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - img
+              - text: Smart Location & Analytics Filters
+            - generic: Select your location and customize your restaurant search preferences
+          - generic:
+            - generic:
+              - button [expanded] [ref=e2] [cursor=pointer]:
+                - generic [ref=e3] [cursor=pointer]:
+                  - img [ref=e4] [cursor=pointer]
+                  - generic [ref=e7] [cursor=pointer]: Select location
+                - img [ref=e8] [cursor=pointer]
+              - button [ref=e10] [cursor=pointer]:
+                - img [ref=e11] [cursor=pointer]
+                - text: Current Location
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                  - text: Cuisine Preference
+                - combobox
+              - generic:
+                - generic:
+                  - img
+                  - text: Minimum Rating
+                - combobox
+              - generic:
+                - generic:
+                  - img
+                  - text: Search Radius
+                - combobox
+            - button [ref=e13] [cursor=pointer]: Search Restaurants
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - img
+            - heading [level=3]: No night restaurants found
+            - paragraph: Try adjusting your location or filters to find more options
+            - button [ref=e14] [cursor=pointer]:
+              - img [ref=e15] [cursor=pointer]
+              - text: Try Current Location
+  - alert
+  - menu "Select location" [active] [ref=e17]:
+    - generic [ref=e18]:
+      - button "Use Current Location" [ref=e19] [cursor=pointer]:
+        - img [ref=e20] [cursor=pointer]
+        - text: Use Current Location
+      - button "Pin Location on Map" [ref=e23] [cursor=pointer]:
+        - img [ref=e24] [cursor=pointer]
+        - text: Pin Location on Map
+      - generic [ref=e27]:
+        - heading "Saved Locations (2)" [level=4] [ref=e28]
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - button "HSR Layout 12.9136381, 77.6428420" [ref=e31] [cursor=pointer]:
+              - generic [ref=e32] [cursor=pointer]:
+                - generic [ref=e33] [cursor=pointer]: HSR Layout
+                - generic [ref=e34] [cursor=pointer]: 12.9136381, 77.6428420
+            - button [ref=e35] [cursor=pointer]:
+              - img [ref=e36] [cursor=pointer]
+          - generic [ref=e39]:
+            - button "CBE Airport 11.0305050, 77.0388794" [ref=e40] [cursor=pointer]:
+              - generic [ref=e41] [cursor=pointer]:
+                - generic [ref=e42] [cursor=pointer]: CBE Airport
+                - generic [ref=e43] [cursor=pointer]: 11.0305050, 77.0388794
+            - button [ref=e44] [cursor=pointer]:
+              - img [ref=e45] [cursor=pointer]
+      - generic [ref=e48]:
+        - heading "Recent Searches (5)" [level=4] [ref=e49]
+        - generic [ref=e50]:
+          - button "12.9136381, 77.6428420" [ref=e51] [cursor=pointer]:
+            - generic [ref=e53] [cursor=pointer]: 12.9136381, 77.6428420
+          - button "11.0305050, 77.0388794" [ref=e54] [cursor=pointer]:
+            - generic [ref=e56] [cursor=pointer]: 11.0305050, 77.0388794
+          - button "11.0321374, 77.0315697" [ref=e57] [cursor=pointer]:
+            - generic [ref=e59] [cursor=pointer]: 11.0321374, 77.0315697
+          - button [ref=e60] [cursor=pointer]
+          - button "Coimbatore, Tamil Nadu, India" [ref=e61] [cursor=pointer]:
+            - generic [ref=e63] [cursor=pointer]: Coimbatore, Tamil Nadu, India
+```

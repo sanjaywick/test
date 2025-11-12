@@ -1,0 +1,80 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link "LatePlate Finder" [ref=e5] [cursor=pointer]:
+          - /url: /
+        - link "Home" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - button "Home" [ref=e8] [cursor=pointer]
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - heading "Find Your Favorite Restaurants" [level=1] [ref=e11]
+        - paragraph [ref=e12]: Discover amazing restaurants open anytime with intelligent analytics-driven recommendations
+        - generic [ref=e13]:
+          - img [ref=e14]
+          - generic [ref=e17]: Powered by location analysis, preference matching, and real-time availability
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - img [ref=e22]
+            - text: Smart Location & Analytics Filters
+          - generic [ref=e25]: Select your location and customize your restaurant search preferences
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - button "Select location" [ref=e29] [cursor=pointer]:
+              - generic [ref=e30] [cursor=pointer]:
+                - img [ref=e31] [cursor=pointer]
+                - generic [ref=e34] [cursor=pointer]: Select location
+              - img [ref=e35] [cursor=pointer]
+            - button "Current Location" [ref=e37] [cursor=pointer]:
+              - img [ref=e38] [cursor=pointer]
+              - text: Current Location
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - generic [ref=e42]:
+                - img [ref=e43]
+                - text: Cuisine Preference
+              - combobox [ref=e45]:
+                - option "All Cuisines" [selected]
+                - option "🍝 Italian"
+                - option "🍔 American"
+                - option "🌮 Mexican"
+                - option "🥢 Chinese"
+                - option "🍛 Indian"
+                - option "🥥 South Indian"
+                - option "🫓 North Indian"
+                - option "🍢 Street Food"
+            - generic [ref=e46]:
+              - generic [ref=e47]:
+                - img [ref=e48]
+                - text: Minimum Rating
+              - combobox [ref=e50]:
+                - option "Any Rating" [selected]
+                - option "⭐⭐⭐⭐ 4+ Stars"
+                - option "⭐⭐⭐ 3+ Stars"
+                - option "⭐⭐ 2+ Stars"
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - img [ref=e53]
+                - text: Search Radius
+              - combobox [ref=e55]:
+                - option "📍 Within 1 mile"
+                - option "📍 Within 5 miles" [selected]
+                - option "📍 Within 10 miles"
+                - option "📍 Within 25 miles"
+          - button "Search Restaurants" [ref=e57] [cursor=pointer]
+      - generic [ref=e60]:
+        - img [ref=e62]
+        - heading "No night restaurants found" [level=3] [ref=e66]
+        - paragraph [ref=e67]: Try adjusting your location or filters to find more options
+        - button "Try Current Location" [ref=e68] [cursor=pointer]:
+          - img [ref=e69] [cursor=pointer]
+          - text: Try Current Location
+  - region "Notifications (F8)":
+    - list
+  - alert [ref=e71]
+```

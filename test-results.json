@@ -1,0 +1,2653 @@
+{
+  "config": {
+    "configFile": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\playwright.config.ts",
+    "rootDir": "Y:/CIT/A- Sem 9/Minor Project/powerhouselast/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 8
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "Y:/CIT/A- Sem 9/Minor Project/powerhouselast/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Y:/CIT/A- Sem 9/Minor Project/powerhouselast/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Y:/CIT/A- Sem 9/Minor Project/powerhouselast/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "edge",
+        "name": "edge",
+        "testDir": "Y:/CIT/A- Sem 9/Minor Project/powerhouselast/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Y:/CIT/A- Sem 9/Minor Project/powerhouselast/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "brave",
+        "name": "brave",
+        "testDir": "Y:/CIT/A- Sem 9/Minor Project/powerhouselast/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 8,
+    "webServer": {
+      "command": "npm run dev",
+      "port": 3000,
+      "reuseExistingServer": true,
+      "timeout": 120000
+    }
+  },
+  "suites": [
+    {
+      "title": "authentication.spec.ts",
+      "file": "authentication.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Authentication Flow",
+          "file": "authentication.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should login with database user credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 87,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9752,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:17.742Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\authentication-Authenticat-11c25-h-database-user-credentials-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "70f6afe7e350c931056e-e9d163ca413e23200719",
+              "file": "authentication.spec.ts",
+              "line": 4,
+              "column": 7
+            },
+            {
+              "title": "should handle invalid credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 88,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 6408,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:17.752Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\authentication-Authenticat-52575--handle-invalid-credentials-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "70f6afe7e350c931056e-a265a0fe46ef0a64722a",
+              "file": "authentication.spec.ts",
+              "line": 17,
+              "column": 7
+            },
+            {
+              "title": "should allow user to select location after login",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 89,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 11032,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:17.770Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\authentication-Authenticat-1e69d-select-location-after-login-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "70f6afe7e350c931056e-57b1cf138a0740b3f210",
+              "file": "authentication.spec.ts",
+              "line": 28,
+              "column": 7
+            },
+            {
+              "title": "should login with database user credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 95,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 9463,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:41.122Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\authentication-Authenticat-11c25-h-database-user-credentials-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "70f6afe7e350c931056e-38b2fe4468019900dfba",
+              "file": "authentication.spec.ts",
+              "line": 4,
+              "column": 7
+            },
+            {
+              "title": "should handle invalid credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 96,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 5893,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:41.128Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\authentication-Authenticat-52575--handle-invalid-credentials-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "70f6afe7e350c931056e-4161d2c3fb7e45dd5bcd",
+              "file": "authentication.spec.ts",
+              "line": 17,
+              "column": 7
+            },
+            {
+              "title": "should allow user to select location after login",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 97,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 10629,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:42.295Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\authentication-Authenticat-1e69d-select-location-after-login-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "70f6afe7e350c931056e-20263ecfd4f710253139",
+              "file": "authentication.spec.ts",
+              "line": 28,
+              "column": 7
+            },
+            {
+              "title": "should login with database user credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 103,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 8741,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:17.401Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\authentication-Authenticat-11c25-h-database-user-credentials-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "70f6afe7e350c931056e-95cd7f810a1c199d6a8f",
+              "file": "authentication.spec.ts",
+              "line": 4,
+              "column": 7
+            },
+            {
+              "title": "should handle invalid credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 104,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5509,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:18.740Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\authentication-Authenticat-52575--handle-invalid-credentials-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "70f6afe7e350c931056e-0eace06ee5418760e579",
+              "file": "authentication.spec.ts",
+              "line": 17,
+              "column": 7
+            },
+            {
+              "title": "should allow user to select location after login",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 107,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 7402,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:20.968Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\authentication-Authenticat-1e69d-select-location-after-login-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "70f6afe7e350c931056e-6a84e4a2c2166f1525b9",
+              "file": "authentication.spec.ts",
+              "line": 28,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "homepage.spec.ts",
+      "file": "homepage.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Homepage Navigation",
+          "file": "homepage.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should display login and signup buttons when not authenticated",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 90,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 5368,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:17.783Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-a8f4b-tons-when-not-authenticated-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "84e7eb052e8cbae1c9f0-67dbc6c6416985d2dcca",
+              "file": "homepage.spec.ts",
+              "line": 4,
+              "column": 7
+            },
+            {
+              "title": "should navigate to login page when login button is clicked",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 91,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 6473,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:17.749Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-a4b67-hen-login-button-is-clicked-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "84e7eb052e8cbae1c9f0-088181698f2a5e24d99c",
+              "file": "homepage.spec.ts",
+              "line": 11,
+              "column": 7
+            },
+            {
+              "title": "should navigate to signup page when signup button is clicked",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 92,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 5809,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:17.754Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-3650c-en-signup-button-is-clicked-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "84e7eb052e8cbae1c9f0-d03366ecab1e9ac67506",
+              "file": "homepage.spec.ts",
+              "line": 18,
+              "column": 7
+            },
+            {
+              "title": "should display user menu when authenticated",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 93,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 7738,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:17.783Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "84e7eb052e8cbae1c9f0-2f6639533dd2c82af5c9",
+              "file": "homepage.spec.ts",
+              "line": 25,
+              "column": 7
+            },
+            {
+              "title": "should display login and signup buttons when not authenticated",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 98,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 4444,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:43.688Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-a8f4b-tons-when-not-authenticated-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "84e7eb052e8cbae1c9f0-dcab46caff48d73c57f1",
+              "file": "homepage.spec.ts",
+              "line": 4,
+              "column": 7
+            },
+            {
+              "title": "should navigate to login page when login button is clicked",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 99,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4714,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:47.698Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-a4b67-hen-login-button-is-clicked-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "84e7eb052e8cbae1c9f0-e71281cf2baf65be2dfb",
+              "file": "homepage.spec.ts",
+              "line": 11,
+              "column": 7
+            },
+            {
+              "title": "should navigate to signup page when signup button is clicked",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 96,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 5741,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:49.209Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-3650c-en-signup-button-is-clicked-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "84e7eb052e8cbae1c9f0-752b9dd69441a12ee9ee",
+              "file": "homepage.spec.ts",
+              "line": 18,
+              "column": 7
+            },
+            {
+              "title": "should display user menu when authenticated",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 100,
+                      "parallelIndex": 7,
+                      "status": "passed",
+                      "duration": 6578,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:52.034Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "84e7eb052e8cbae1c9f0-f7a7df533c7f14405b59",
+              "file": "homepage.spec.ts",
+              "line": 25,
+              "column": 7
+            },
+            {
+              "title": "should display login and signup buttons when not authenticated",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 105,
+                      "parallelIndex": 7,
+                      "status": "passed",
+                      "duration": 3413,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:19.862Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-a8f4b-tons-when-not-authenticated-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "84e7eb052e8cbae1c9f0-3cd443ce792a22e55e50",
+              "file": "homepage.spec.ts",
+              "line": 4,
+              "column": 7
+            },
+            {
+              "title": "should navigate to login page when login button is clicked",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 106,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 4466,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:20.437Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-a4b67-hen-login-button-is-clicked-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "84e7eb052e8cbae1c9f0-d41de33ccbd2adba278a",
+              "file": "homepage.spec.ts",
+              "line": 11,
+              "column": 7
+            },
+            {
+              "title": "should navigate to signup page when signup button is clicked",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 108,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 5539,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:24.308Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-3650c-en-signup-button-is-clicked-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "84e7eb052e8cbae1c9f0-543854993e71bd9f6d30",
+              "file": "homepage.spec.ts",
+              "line": 18,
+              "column": 7
+            },
+            {
+              "title": "should display user menu when authenticated",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 109,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 15958,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m failed\n\nLocator:  getByText('Welcome, Test User')\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Welcome, Test User')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m failed\n\nLocator:  getByText('Welcome, Test User')\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Welcome, Test User')\u001b[22m\n\n    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\homepage.spec.ts:43:56",
+                        "location": {
+                          "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\homepage.spec.ts",
+                          "column": 56,
+                          "line": 43
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 41 |\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-menu\"\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m\"Welcome, Test User\"\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\n \u001b[90m    |\u001b[39m                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m   })\n \u001b[90m 45 |\u001b[39m })\n \u001b[90m 46 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\homepage.spec.ts",
+                            "column": 56,
+                            "line": 43
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m()\u001b[22m failed\n\nLocator:  getByText('Welcome, Test User')\nExpected: visible\nReceived: <element(s) not found>\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Welcome, Test User')\u001b[22m\n\n\n\u001b[0m \u001b[90m 41 |\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-menu\"\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m\"Welcome, Test User\"\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\n \u001b[90m    |\u001b[39m                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m   })\n \u001b[90m 45 |\u001b[39m })\n \u001b[90m 46 |\u001b[39m\u001b[0m\n\u001b[2m    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\homepage.spec.ts:43:56\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:24.327Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-brave\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-brave\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-brave\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\homepage-Homepage-Navigati-f88f1-ser-menu-when-authenticated-brave\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\homepage.spec.ts",
+                        "column": 56,
+                        "line": 43
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "84e7eb052e8cbae1c9f0-61289c6d6c834ad13cfc",
+              "file": "homepage.spec.ts",
+              "line": 25,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "recipes.spec.ts",
+      "file": "recipes.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Recipe Recommendations",
+          "file": "recipes.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should have Dashboard navigation button",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 94,
+                      "parallelIndex": 7,
+                      "status": "passed",
+                      "duration": 14332,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:17.811Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-acd0f-Dashboard-navigation-button-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-bf852b9c97f8964ffc8f",
+              "file": "recipes.spec.ts",
+              "line": 24,
+              "column": 7
+            },
+            {
+              "title": "should add ingredients and search for recipes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 90,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 14585,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:23.939Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-df48e09609898bfa1ac3",
+              "file": "recipes.spec.ts",
+              "line": 31,
+              "column": 7
+            },
+            {
+              "title": "should display recipe filters",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 92,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 10822,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:24.445Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendations-should-display-recipe-filters-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-e6066ebe2e4023ea01da",
+              "file": "recipes.spec.ts",
+              "line": 57,
+              "column": 7
+            },
+            {
+              "title": "should show ingredient suggestions",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 88,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 10556,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:24.690Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-678c0-show-ingredient-suggestions-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-09a9d8e39042dd40232f",
+              "file": "recipes.spec.ts",
+              "line": 75,
+              "column": 7
+            },
+            {
+              "title": "should handle empty ingredient search",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 91,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 12016,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:24.733Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-9c232-dle-empty-ingredient-search-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-e7aa671244d96ebbfb8d",
+              "file": "recipes.spec.ts",
+              "line": 91,
+              "column": 7
+            },
+            {
+              "title": "should remove added ingredients",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 93,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 9220,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:27.607Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-d8139-ld-remove-added-ingredients-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-86af9ee79684c1713e87",
+              "file": "recipes.spec.ts",
+              "line": 110,
+              "column": 7
+            },
+            {
+              "title": "should have Dashboard navigation button",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 98,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 19865,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:50.185Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-acd0f-Dashboard-navigation-button-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-07bff9d30b20a012d1db",
+              "file": "recipes.spec.ts",
+              "line": 24,
+              "column": 7
+            },
+            {
+              "title": "should add ingredients and search for recipes",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 101,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 23350,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\recipes.spec.ts:54:47",
+                        "location": {
+                          "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\recipes.spec.ts",
+                          "column": 47,
+                          "line": 54
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 52 |\u001b[39m     \u001b[36mconst\u001b[39m hasNoResultsMessage \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m noResultsMessage\u001b[33m.\u001b[39misVisible()\n \u001b[90m 53 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 54 |\u001b[39m     expect(hasResults \u001b[33m||\u001b[39m hasNoResultsMessage)\u001b[33m.\u001b[39mtoBeTruthy()\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 55 |\u001b[39m   })\n \u001b[90m 56 |\u001b[39m\n \u001b[90m 57 |\u001b[39m   test(\u001b[32m\"should display recipe filters\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\recipes.spec.ts",
+                            "column": 47,
+                            "line": 54
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n\u001b[0m \u001b[90m 52 |\u001b[39m     \u001b[36mconst\u001b[39m hasNoResultsMessage \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m noResultsMessage\u001b[33m.\u001b[39misVisible()\n \u001b[90m 53 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 54 |\u001b[39m     expect(hasResults \u001b[33m||\u001b[39m hasNoResultsMessage)\u001b[33m.\u001b[39mtoBeTruthy()\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 55 |\u001b[39m   })\n \u001b[90m 56 |\u001b[39m\n \u001b[90m 57 |\u001b[39m   test(\u001b[32m\"should display recipe filters\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\recipes.spec.ts:54:47\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:53.431Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-edge\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-edge\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-edge\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-edge\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\recipes.spec.ts",
+                        "column": 47,
+                        "line": 54
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-01fedaed947e6016fa0e",
+              "file": "recipes.spec.ts",
+              "line": 31,
+              "column": 7
+            },
+            {
+              "title": "should display recipe filters",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 102,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 17040,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:54.393Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendations-should-display-recipe-filters-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-c1b147d7ade507a6600b",
+              "file": "recipes.spec.ts",
+              "line": 57,
+              "column": 7
+            },
+            {
+              "title": "should show ingredient suggestions",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 95,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 17054,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:52.991Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-678c0-show-ingredient-suggestions-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-75d83aa9484cfe986ad3",
+              "file": "recipes.spec.ts",
+              "line": 75,
+              "column": 7
+            },
+            {
+              "title": "should handle empty ingredient search",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 99,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18916,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:54.439Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-9c232-dle-empty-ingredient-search-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-c20f96ad8a224aac4afe",
+              "file": "recipes.spec.ts",
+              "line": 91,
+              "column": 7
+            },
+            {
+              "title": "should remove added ingredients",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 97,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 17046,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:55.636Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-d8139-ld-remove-added-ingredients-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-9566da624642c61228c1",
+              "file": "recipes.spec.ts",
+              "line": 110,
+              "column": 7
+            },
+            {
+              "title": "should have Dashboard navigation button",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 105,
+                      "parallelIndex": 7,
+                      "status": "passed",
+                      "duration": 10457,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:24.529Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-acd0f-Dashboard-navigation-button-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-1d2dc93827446b5e3af5",
+              "file": "recipes.spec.ts",
+              "line": 24,
+              "column": 7
+            },
+            {
+              "title": "should add ingredients and search for recipes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 104,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12600,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:25.374Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-bed3f-ents-and-search-for-recipes-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-4ac70113d9f48d751236",
+              "file": "recipes.spec.ts",
+              "line": 31,
+              "column": 7
+            },
+            {
+              "title": "should display recipe filters",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 106,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 8821,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:26.187Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendations-should-display-recipe-filters-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-86ed47bc1d7850934b2e",
+              "file": "recipes.spec.ts",
+              "line": 57,
+              "column": 7
+            },
+            {
+              "title": "should show ingredient suggestions",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 110,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 11833,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:28.755Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-678c0-show-ingredient-suggestions-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-98d951d049e340aca042",
+              "file": "recipes.spec.ts",
+              "line": 75,
+              "column": 7
+            },
+            {
+              "title": "should handle empty ingredient search",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 103,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 12807,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:27.330Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-9c232-dle-empty-ingredient-search-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-3fdde6bd6ab38e6a8e79",
+              "file": "recipes.spec.ts",
+              "line": 91,
+              "column": 7
+            },
+            {
+              "title": "should remove added ingredients",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 107,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 11104,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:29.624Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\recipes-Recipe-Recommendat-d8139-ld-remove-added-ingredients-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "723a17b4fbf153e3b0b6-7406b4967a76117e587e",
+              "file": "recipes.spec.ts",
+              "line": 110,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "restaurants.spec.ts",
+      "file": "restaurants.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Restaurant Search",
+          "file": "restaurants.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should have Home navigation button",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 87,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14786,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:28.401Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c081a-have-Home-navigation-button-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-3b2e79516b9ecd20dd76",
+              "file": "restaurants.spec.ts",
+              "line": 16,
+              "column": 7
+            },
+            {
+              "title": "should search restaurants by HSR Layout location",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 89,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 11121,
+                      "error": {
+                        "message": "Error: locator.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"location-selector\"]').or(getByPlaceholder(/location/i)).or(locator('input[type=\"text\"]').first())\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-state=\"open\" aria-haspopup=\"menu\" aria-expanded=\"true\" id=\"radix-:R5d5brpkq:\" data-testid=\"location-selector\" aria-controls=\"radix-:R5d5brpkqH1:\" class=\"inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrin…>…</button>\u001b[22m\n\u001b[2m    - fill(\"HSR Layout\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n",
+                        "stack": "Error: locator.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"location-selector\"]').or(getByPlaceholder(/location/i)).or(locator('input[type=\"text\"]').first())\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-state=\"open\" aria-haspopup=\"menu\" aria-expanded=\"true\" id=\"radix-:R5d5brpkq:\" data-testid=\"location-selector\" aria-controls=\"radix-:R5d5brpkqH1:\" class=\"inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrin…>…</button>\u001b[22m\n\u001b[2m    - fill(\"HSR Layout\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n\n    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts:34:30",
+                        "location": {
+                          "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                          "column": 30,
+                          "line": 34
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 32 |\u001b[39m       \u001b[36mawait\u001b[39m hsrOption\u001b[33m.\u001b[39mclick()\n \u001b[90m 33 |\u001b[39m     } \u001b[36melse\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m locationSelector\u001b[33m.\u001b[39mfill(\u001b[32m\"HSR Layout\"\u001b[39m)\n \u001b[90m    |\u001b[39m                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m     }\n \u001b[90m 36 |\u001b[39m\n \u001b[90m 37 |\u001b[39m     \u001b[36mconst\u001b[39m searchButton \u001b[33m=\u001b[39m page\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                            "column": 30,
+                            "line": 34
+                          },
+                          "message": "Error: locator.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"location-selector\"]').or(getByPlaceholder(/location/i)).or(locator('input[type=\"text\"]').first())\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-state=\"open\" aria-haspopup=\"menu\" aria-expanded=\"true\" id=\"radix-:R5d5brpkq:\" data-testid=\"location-selector\" aria-controls=\"radix-:R5d5brpkqH1:\" class=\"inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrin…>…</button>\u001b[22m\n\u001b[2m    - fill(\"HSR Layout\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m       \u001b[36mawait\u001b[39m hsrOption\u001b[33m.\u001b[39mclick()\n \u001b[90m 33 |\u001b[39m     } \u001b[36melse\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m locationSelector\u001b[33m.\u001b[39mfill(\u001b[32m\"HSR Layout\"\u001b[39m)\n \u001b[90m    |\u001b[39m                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m     }\n \u001b[90m 36 |\u001b[39m\n \u001b[90m 37 |\u001b[39m     \u001b[36mconst\u001b[39m searchButton \u001b[33m=\u001b[39m page\u001b[0m\n\u001b[2m    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts:34:30\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:29.498Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                        "column": 30,
+                        "line": 34
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-a19f23c03ca4c4b8678e",
+              "file": "restaurants.spec.ts",
+              "line": 23,
+              "column": 7
+            },
+            {
+              "title": "should filter restaurants by Indian cuisine",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 94,
+                      "parallelIndex": 7,
+                      "status": "failed",
+                      "duration": 11719,
+                      "error": {
+                        "message": "Error: locator.selectOption: options[0].label: expected string, got object",
+                        "stack": "Error: locator.selectOption: options[0].label: expected string, got object\n    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts:62:27",
+                        "location": {
+                          "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                          "column": 27,
+                          "line": 62
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 60 |\u001b[39m       \u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-testid=\"cuisine-filter\"]'\u001b[39m))\n \u001b[90m 61 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m cuisineSelect\u001b[33m.\u001b[39misVisible()) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 62 |\u001b[39m       \u001b[36mawait\u001b[39m cuisineSelect\u001b[33m.\u001b[39mselectOption({ label\u001b[33m:\u001b[39m \u001b[35m/indian/i\u001b[39m })\n \u001b[90m    |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 63 |\u001b[39m     }\n \u001b[90m 64 |\u001b[39m\n \u001b[90m 65 |\u001b[39m     \u001b[36mconst\u001b[39m searchButton \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByText(\u001b[32m\"Search Restaurants\"\u001b[39m)\u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[35m/search/i\u001b[39m }))\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                            "column": 27,
+                            "line": 62
+                          },
+                          "message": "Error: locator.selectOption: options[0].label: expected string, got object\n\n\u001b[0m \u001b[90m 60 |\u001b[39m       \u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-testid=\"cuisine-filter\"]'\u001b[39m))\n \u001b[90m 61 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m cuisineSelect\u001b[33m.\u001b[39misVisible()) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 62 |\u001b[39m       \u001b[36mawait\u001b[39m cuisineSelect\u001b[33m.\u001b[39mselectOption({ label\u001b[33m:\u001b[39m \u001b[35m/indian/i\u001b[39m })\n \u001b[90m    |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 63 |\u001b[39m     }\n \u001b[90m 64 |\u001b[39m\n \u001b[90m 65 |\u001b[39m     \u001b[36mconst\u001b[39m searchButton \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByText(\u001b[32m\"Search Restaurants\"\u001b[39m)\u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[35m/search/i\u001b[39m }))\u001b[0m\n\u001b[2m    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts:62:27\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:35.307Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                        "column": 27,
+                        "line": 62
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-6007fbbfeb292aaeec1a",
+              "file": "restaurants.spec.ts",
+              "line": 56,
+              "column": 7
+            },
+            {
+              "title": "should show Try Current Location button when no results",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 88,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 11691,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:36.357Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-3ad19-tion-button-when-no-results-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-33dbb3910ce56a542134",
+              "file": "restaurants.spec.ts",
+              "line": 81,
+              "column": 7
+            },
+            {
+              "title": "should handle location selector",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 92,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 13940,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:36.388Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-42dc5-ld-handle-location-selector-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-753e569ed715584ac809",
+              "file": "restaurants.spec.ts",
+              "line": 90,
+              "column": 7
+            },
+            {
+              "title": "should have Home navigation button",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 96,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 20783,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:12:56.213Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c081a-have-Home-navigation-button-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-15c48e95951ca07b7e6d",
+              "file": "restaurants.spec.ts",
+              "line": 16,
+              "column": 7
+            },
+            {
+              "title": "should search restaurants by HSR Layout location",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 100,
+                      "parallelIndex": 7,
+                      "status": "failed",
+                      "duration": 15231,
+                      "error": {
+                        "message": "Error: locator.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"location-selector\"]').or(getByPlaceholder(/location/i)).or(locator('input[type=\"text\"]').first())\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-state=\"open\" aria-haspopup=\"menu\" aria-expanded=\"true\" id=\"radix-:R5d5brpkq:\" data-testid=\"location-selector\" aria-controls=\"radix-:R5d5brpkqH1:\" class=\"inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrin…>…</button>\u001b[22m\n\u001b[2m    - fill(\"HSR Layout\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n",
+                        "stack": "Error: locator.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"location-selector\"]').or(getByPlaceholder(/location/i)).or(locator('input[type=\"text\"]').first())\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-state=\"open\" aria-haspopup=\"menu\" aria-expanded=\"true\" id=\"radix-:R5d5brpkq:\" data-testid=\"location-selector\" aria-controls=\"radix-:R5d5brpkqH1:\" class=\"inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrin…>…</button>\u001b[22m\n\u001b[2m    - fill(\"HSR Layout\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n\n    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts:34:30",
+                        "location": {
+                          "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                          "column": 30,
+                          "line": 34
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 32 |\u001b[39m       \u001b[36mawait\u001b[39m hsrOption\u001b[33m.\u001b[39mclick()\n \u001b[90m 33 |\u001b[39m     } \u001b[36melse\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m locationSelector\u001b[33m.\u001b[39mfill(\u001b[32m\"HSR Layout\"\u001b[39m)\n \u001b[90m    |\u001b[39m                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m     }\n \u001b[90m 36 |\u001b[39m\n \u001b[90m 37 |\u001b[39m     \u001b[36mconst\u001b[39m searchButton \u001b[33m=\u001b[39m page\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                            "column": 30,
+                            "line": 34
+                          },
+                          "message": "Error: locator.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"location-selector\"]').or(getByPlaceholder(/location/i)).or(locator('input[type=\"text\"]').first())\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-state=\"open\" aria-haspopup=\"menu\" aria-expanded=\"true\" id=\"radix-:R5d5brpkq:\" data-testid=\"location-selector\" aria-controls=\"radix-:R5d5brpkqH1:\" class=\"inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrin…>…</button>\u001b[22m\n\u001b[2m    - fill(\"HSR Layout\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n\n\n\u001b[0m \u001b[90m 32 |\u001b[39m       \u001b[36mawait\u001b[39m hsrOption\u001b[33m.\u001b[39mclick()\n \u001b[90m 33 |\u001b[39m     } \u001b[36melse\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m locationSelector\u001b[33m.\u001b[39mfill(\u001b[32m\"HSR Layout\"\u001b[39m)\n \u001b[90m    |\u001b[39m                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m     }\n \u001b[90m 36 |\u001b[39m\n \u001b[90m 37 |\u001b[39m     \u001b[36mconst\u001b[39m searchButton \u001b[33m=\u001b[39m page\u001b[0m\n\u001b[2m    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts:34:30\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:01.749Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-edge\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-edge\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-edge\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-edge\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                        "column": 30,
+                        "line": 34
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-bde209e93f11eee80c3b",
+              "file": "restaurants.spec.ts",
+              "line": 23,
+              "column": 7
+            },
+            {
+              "title": "should filter restaurants by Indian cuisine",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 98,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 8474,
+                      "error": {
+                        "message": "Error: locator.selectOption: options[0].label: expected string, got object",
+                        "stack": "Error: locator.selectOption: options[0].label: expected string, got object\n    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts:62:27",
+                        "location": {
+                          "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                          "column": 27,
+                          "line": 62
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 60 |\u001b[39m       \u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-testid=\"cuisine-filter\"]'\u001b[39m))\n \u001b[90m 61 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m cuisineSelect\u001b[33m.\u001b[39misVisible()) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 62 |\u001b[39m       \u001b[36mawait\u001b[39m cuisineSelect\u001b[33m.\u001b[39mselectOption({ label\u001b[33m:\u001b[39m \u001b[35m/indian/i\u001b[39m })\n \u001b[90m    |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 63 |\u001b[39m     }\n \u001b[90m 64 |\u001b[39m\n \u001b[90m 65 |\u001b[39m     \u001b[36mconst\u001b[39m searchButton \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByText(\u001b[32m\"Search Restaurants\"\u001b[39m)\u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[35m/search/i\u001b[39m }))\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                            "column": 27,
+                            "line": 62
+                          },
+                          "message": "Error: locator.selectOption: options[0].label: expected string, got object\n\n\u001b[0m \u001b[90m 60 |\u001b[39m       \u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-testid=\"cuisine-filter\"]'\u001b[39m))\n \u001b[90m 61 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m cuisineSelect\u001b[33m.\u001b[39misVisible()) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 62 |\u001b[39m       \u001b[36mawait\u001b[39m cuisineSelect\u001b[33m.\u001b[39mselectOption({ label\u001b[33m:\u001b[39m \u001b[35m/indian/i\u001b[39m })\n \u001b[90m    |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 63 |\u001b[39m     }\n \u001b[90m 64 |\u001b[39m\n \u001b[90m 65 |\u001b[39m     \u001b[36mconst\u001b[39m searchButton \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByText(\u001b[32m\"Search Restaurants\"\u001b[39m)\u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[35m/search/i\u001b[39m }))\u001b[0m\n\u001b[2m    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts:62:27\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:12.003Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-edge\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-edge\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-edge\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-edge\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                        "column": 27,
+                        "line": 62
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-4af4d8cb7c7369505985",
+              "file": "restaurants.spec.ts",
+              "line": 56,
+              "column": 7
+            },
+            {
+              "title": "should show Try Current Location button when no results",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 95,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 8456,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:12.038Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-3ad19-tion-button-when-no-results-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-9f31b431e36a13272c6b",
+              "file": "restaurants.spec.ts",
+              "line": 81,
+              "column": 7
+            },
+            {
+              "title": "should handle location selector",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "edge",
+                  "projectName": "edge",
+                  "results": [
+                    {
+                      "workerIndex": 102,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 11675,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:13.518Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-42dc5-ld-handle-location-selector-edge\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-884e1797ce00c6cdd4ef",
+              "file": "restaurants.spec.ts",
+              "line": 90,
+              "column": 7
+            },
+            {
+              "title": "should have Home navigation button",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 108,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 11647,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:30.782Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c081a-have-Home-navigation-button-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-388090f521bdb40fd2c8",
+              "file": "restaurants.spec.ts",
+              "line": 16,
+              "column": 7
+            },
+            {
+              "title": "should search restaurants by HSR Layout location",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 105,
+                      "parallelIndex": 7,
+                      "status": "failed",
+                      "duration": 9995,
+                      "error": {
+                        "message": "Error: locator.isVisible: Error: strict mode violation: getByText('HSR Layout').or(locator('[data-testid=\"location-option-HSR Layout\"]')) resolved to 2 elements:\n    1) <button data-testid=\"location-option-HSR Layout\" class=\"inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-gray-900 flex-1 justify-start text-left h-auto p-0\">…</button> aka getByTestId('location-option-HSR Layout')\n    2) <div class=\"font-medium\">HSR Layout</div> aka getByTestId('location-option-HSR Layout')\n\nCall log:\n\u001b[2m    - checking visibility of getByText('HSR Layout').or(locator('[data-testid=\"location-option-HSR Layout\"]'))\u001b[22m\n",
+                        "stack": "Error: locator.isVisible: Error: strict mode violation: getByText('HSR Layout').or(locator('[data-testid=\"location-option-HSR Layout\"]')) resolved to 2 elements:\n    1) <button data-testid=\"location-option-HSR Layout\" class=\"inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-gray-900 flex-1 justify-start text-left h-auto p-0\">…</button> aka getByTestId('location-option-HSR Layout')\n    2) <div class=\"font-medium\">HSR Layout</div> aka getByTestId('location-option-HSR Layout')\n\nCall log:\n\u001b[2m    - checking visibility of getByText('HSR Layout').or(locator('[data-testid=\"location-option-HSR Layout\"]'))\u001b[22m\n\n    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts:31:25",
+                        "location": {
+                          "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                          "column": 25,
+                          "line": 31
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m     \u001b[36mconst\u001b[39m hsrOption \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByText(\u001b[32m\"HSR Layout\"\u001b[39m)\u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-testid=\"location-option-HSR Layout\"]'\u001b[39m))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m hsrOption\u001b[33m.\u001b[39misVisible()) {\n \u001b[90m    |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m       \u001b[36mawait\u001b[39m hsrOption\u001b[33m.\u001b[39mclick()\n \u001b[90m 33 |\u001b[39m     } \u001b[36melse\u001b[39m {\n \u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m locationSelector\u001b[33m.\u001b[39mfill(\u001b[32m\"HSR Layout\"\u001b[39m)\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                            "column": 25,
+                            "line": 31
+                          },
+                          "message": "Error: locator.isVisible: Error: strict mode violation: getByText('HSR Layout').or(locator('[data-testid=\"location-option-HSR Layout\"]')) resolved to 2 elements:\n    1) <button data-testid=\"location-option-HSR Layout\" class=\"inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-gray-900 flex-1 justify-start text-left h-auto p-0\">…</button> aka getByTestId('location-option-HSR Layout')\n    2) <div class=\"font-medium\">HSR Layout</div> aka getByTestId('location-option-HSR Layout')\n\nCall log:\n\u001b[2m    - checking visibility of getByText('HSR Layout').or(locator('[data-testid=\"location-option-HSR Layout\"]'))\u001b[22m\n\n\n\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m     \u001b[36mconst\u001b[39m hsrOption \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByText(\u001b[32m\"HSR Layout\"\u001b[39m)\u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-testid=\"location-option-HSR Layout\"]'\u001b[39m))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m hsrOption\u001b[33m.\u001b[39misVisible()) {\n \u001b[90m    |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m       \u001b[36mawait\u001b[39m hsrOption\u001b[33m.\u001b[39mclick()\n \u001b[90m 33 |\u001b[39m     } \u001b[36melse\u001b[39m {\n \u001b[90m 34 |\u001b[39m       \u001b[36mawait\u001b[39m locationSelector\u001b[33m.\u001b[39mfill(\u001b[32m\"HSR Layout\"\u001b[39m)\u001b[0m\n\u001b[2m    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts:31:25\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:35.531Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-brave\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-brave\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-brave\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-c4568-ants-by-HSR-Layout-location-brave\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                        "column": 25,
+                        "line": 31
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-54cb1989c7dc58e897e7",
+              "file": "restaurants.spec.ts",
+              "line": 23,
+              "column": 7
+            },
+            {
+              "title": "should filter restaurants by Indian cuisine",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 106,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 8485,
+                      "error": {
+                        "message": "Error: locator.selectOption: options[0].label: expected string, got object",
+                        "stack": "Error: locator.selectOption: options[0].label: expected string, got object\n    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts:62:27",
+                        "location": {
+                          "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                          "column": 27,
+                          "line": 62
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 60 |\u001b[39m       \u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-testid=\"cuisine-filter\"]'\u001b[39m))\n \u001b[90m 61 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m cuisineSelect\u001b[33m.\u001b[39misVisible()) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 62 |\u001b[39m       \u001b[36mawait\u001b[39m cuisineSelect\u001b[33m.\u001b[39mselectOption({ label\u001b[33m:\u001b[39m \u001b[35m/indian/i\u001b[39m })\n \u001b[90m    |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 63 |\u001b[39m     }\n \u001b[90m 64 |\u001b[39m\n \u001b[90m 65 |\u001b[39m     \u001b[36mconst\u001b[39m searchButton \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByText(\u001b[32m\"Search Restaurants\"\u001b[39m)\u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[35m/search/i\u001b[39m }))\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                            "column": 27,
+                            "line": 62
+                          },
+                          "message": "Error: locator.selectOption: options[0].label: expected string, got object\n\n\u001b[0m \u001b[90m 60 |\u001b[39m       \u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-testid=\"cuisine-filter\"]'\u001b[39m))\n \u001b[90m 61 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m cuisineSelect\u001b[33m.\u001b[39misVisible()) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 62 |\u001b[39m       \u001b[36mawait\u001b[39m cuisineSelect\u001b[33m.\u001b[39mselectOption({ label\u001b[33m:\u001b[39m \u001b[35m/indian/i\u001b[39m })\n \u001b[90m    |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 63 |\u001b[39m     }\n \u001b[90m 64 |\u001b[39m\n \u001b[90m 65 |\u001b[39m     \u001b[36mconst\u001b[39m searchButton \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByText(\u001b[32m\"Search Restaurants\"\u001b[39m)\u001b[33m.\u001b[39mor(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[35m/search/i\u001b[39m }))\u001b[0m\n\u001b[2m    at Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts:62:27\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:35.541Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-brave\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-brave\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-brave\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-cd4c3-staurants-by-Indian-cuisine-brave\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\tests\\restaurants.spec.ts",
+                        "column": 27,
+                        "line": 62
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-57c1de9f089efc91e7b8",
+              "file": "restaurants.spec.ts",
+              "line": 56,
+              "column": 7
+            },
+            {
+              "title": "should show Try Current Location button when no results",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 104,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4532,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:40.655Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-3ad19-tion-button-when-no-results-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-bcfb1730bc150253d1dd",
+              "file": "restaurants.spec.ts",
+              "line": 81,
+              "column": 7
+            },
+            {
+              "title": "should handle location selector",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "brave",
+                  "projectName": "brave",
+                  "results": [
+                    {
+                      "workerIndex": 103,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 6616,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-22T06:13:41.254Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "Y:\\CIT\\A- Sem 9\\Minor Project\\powerhouselast\\test-results\\restaurants-Restaurant-Sea-42dc5-ld-handle-location-selector-brave\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "627e0f4f99d9dd175176-d2613faa1ce4b068bd68",
+              "file": "restaurants.spec.ts",
+              "line": 90,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-09-22T06:12:16.422Z",
+    "duration": 92556.755,
+    "expected": 46,
+    "skipped": 0,
+    "unexpected": 8,
+    "flaky": 0
+  }
+}

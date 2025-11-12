@@ -1,0 +1,70 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link "LatePlate Finder" [ref=e5] [cursor=pointer]:
+          - /url: /dashboard
+        - generic [ref=e6]:
+          - button "Select location" [ref=e8] [cursor=pointer]:
+            - generic [ref=e9] [cursor=pointer]:
+              - img [ref=e10] [cursor=pointer]
+              - generic [ref=e13] [cursor=pointer]: Select location
+            - img [ref=e14] [cursor=pointer]
+          - link "Dashboard" [ref=e16] [cursor=pointer]:
+            - /url: /dashboard
+            - button "Dashboard" [ref=e17] [cursor=pointer]
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - heading "Recipe Recommendations" [level=1] [ref=e20]
+        - paragraph [ref=e21]: Find delicious recipes based on ingredients you have
+        - img [ref=e23]
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - img [ref=e28]
+            - text: Your Ingredients
+          - generic [ref=e30]: Include ingredients you have available to get personalized recipe suggestions
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - textbox "Enter an ingredient (e.g., chana, potatoes, onion)" [ref=e33]
+            - button "Add" [ref=e34] [cursor=pointer]:
+              - img [ref=e35] [cursor=pointer]
+              - text: Add
+          - generic [ref=e36]:
+            - generic [ref=e37]:
+              - text: tomato
+              - img [ref=e38]
+            - generic [ref=e41]:
+              - text: onion
+              - img [ref=e42]
+          - generic [ref=e45]:
+            - generic [ref=e46]:
+              - generic [ref=e47]: Max Cook Time
+              - combobox [ref=e48]:
+                - option "⏰ Any time" [selected]
+                - option "⚡ Under 15 min"
+                - option "🕐 Under 30 min"
+                - option "🕑 Under 1 hour"
+            - generic [ref=e49]:
+              - generic [ref=e50]: Difficulty
+              - combobox [ref=e51]:
+                - option "🎯 Any difficulty" [selected]
+                - option "🟢 Easy"
+                - option "🟡 Medium"
+                - option "🔴 Hard"
+            - generic [ref=e52]:
+              - generic [ref=e53]: Dietary
+              - combobox [ref=e54]:
+                - option "🍽️ No restrictions" [selected]
+                - option "🥬 Vegetarian"
+                - option "🌱 Vegan"
+                - option "🌾 Gluten Free"
+                - option "🥩 Low Carb"
+          - button "Finding Recipes..." [disabled] [ref=e55] [cursor=pointer]: Finding Recipes...
+  - region "Notifications (F8)":
+    - list
+  - alert [ref=e56]
+```

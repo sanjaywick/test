@@ -1,0 +1,102 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: LatePlate Finder
+        - button "Select location" [ref=e9] [cursor=pointer]:
+          - generic [ref=e10] [cursor=pointer]:
+            - img [ref=e11] [cursor=pointer]
+            - generic [ref=e14] [cursor=pointer]: Select location
+          - img [ref=e15] [cursor=pointer]
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - img [ref=e19]
+            - generic [ref=e22]: 11:43 AM
+          - generic [ref=e23]:
+            - link "Login" [ref=e24] [cursor=pointer]:
+              - /url: /auth/login
+              - button "Login" [ref=e25] [cursor=pointer]
+            - link "Sign Up" [ref=e26] [cursor=pointer]:
+              - /url: /auth/signup
+              - button "Sign Up" [ref=e27] [cursor=pointer]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - heading "Late Night Food Discovery" [level=1] [ref=e30]:
+          - text: Late Night
+          - generic [ref=e31]: Food Discovery
+        - paragraph [ref=e32]: Your companion to discover open restaurants, get personalized recipe suggestions, or find 24/7 grocery stores with smart recommendations.
+        - link "Get Started Free" [ref=e34] [cursor=pointer]:
+          - /url: /auth/signup
+          - button "Get Started Free" [ref=e35] [cursor=pointer]:
+            - text: Get Started Free
+            - img [ref=e36] [cursor=pointer]
+      - generic [ref=e38]:
+        - generic [ref=e41]:
+          - img [ref=e43]
+          - generic [ref=e46]:
+            - img [ref=e48]
+            - heading "Find Open Restaurants" [level=3] [ref=e51]
+            - paragraph [ref=e52]: Smart restaurant discovery with personalized recommendations
+            - generic [ref=e53]:
+              - strong [ref=e54]: "Analytics:"
+              - text: Location-based filtering • Cuisine preferences • Rating analysis
+            - link "Explore Now" [ref=e55] [cursor=pointer]:
+              - /url: /restaurants
+              - button "Explore Now" [ref=e56] [cursor=pointer]:
+                - img [ref=e57] [cursor=pointer]
+                - text: Explore Now
+                - img [ref=e59] [cursor=pointer]
+        - generic [ref=e63]:
+          - img [ref=e65]
+          - generic [ref=e67]:
+            - img [ref=e69]
+            - heading "Recipe Recommendations" [level=3] [ref=e71]
+            - paragraph [ref=e72]: Smart recipe matching based on your ingredients and dietary needs
+            - generic [ref=e73]:
+              - strong [ref=e74]: "Analytics:"
+              - text: Ingredient matching • Dietary analysis • Cooking time optimization
+            - link "Explore Now" [ref=e75] [cursor=pointer]:
+              - /url: /recipes
+              - button "Explore Now" [ref=e76] [cursor=pointer]:
+                - img [ref=e77] [cursor=pointer]
+                - text: Explore Now
+                - img [ref=e79] [cursor=pointer]
+        - generic [ref=e83]:
+          - img [ref=e85]
+          - generic [ref=e89]:
+            - img [ref=e91]
+            - heading "24/7 Grocery Stores" [level=3] [ref=e95]
+            - paragraph [ref=e96]: Intelligent store finder with real-time availability and distance optimization
+            - generic [ref=e97]:
+              - strong [ref=e98]: "Analytics:"
+              - text: Distance optimization • Store type filtering • Availability tracking
+            - link "Explore Now" [ref=e99] [cursor=pointer]:
+              - /url: /grocery
+              - button "Explore Now" [ref=e100] [cursor=pointer]:
+                - img [ref=e101] [cursor=pointer]
+                - text: Explore Now
+                - img [ref=e103] [cursor=pointer]
+      - generic [ref=e105]:
+        - generic [ref=e106]:
+          - img [ref=e108]
+          - generic [ref=e113]: 45+
+          - generic [ref=e114]: Active Users
+        - generic [ref=e115]:
+          - img [ref=e117]
+          - generic [ref=e120]: 500+
+          - generic [ref=e121]: Restaurants
+        - generic [ref=e122]:
+          - img [ref=e124]
+          - generic [ref=e126]: 6.7K+
+          - generic [ref=e127]: Recipes
+        - generic [ref=e128]:
+          - img [ref=e130]
+          - generic [ref=e132]: 3.3/5
+          - generic [ref=e133]: Reviews
+  - region "Notifications (F8)":
+    - list
+  - alert [ref=e134]
+```
